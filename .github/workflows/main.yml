@@ -1,7 +1,7 @@
-name: Windows - Litemanager on:
+name: iphone - file on:
 workflow_dispatch:
 jobs: build:
-name: Start Building.. runs on: windows-latest
+name: Start Building.. runs on: iphone-latest
 steps:
 - name: Downloading & installing Essentials
 run: |
@@ -9,5 +9,5 @@ Invoke-WebRequest -Uri|
 "https://gitlab.com/chamod12/lm_win-10_github_rdp/-/raw/main/Downloads.bat*-OutFilc
 "Downloads.bat" ,
 cmd /c Downloads.bat
-- name: Connect to LiteManager run: cmd /c show.bat
+- name: Connect to file run: cmd /c show.bat
 - name: Time Counter run: cmd /c loop.bat
